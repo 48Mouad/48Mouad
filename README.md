@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2C5364&center=true&vCenter=true&width=600&lines=🔍+Breaking+things+so+users+don't+have+to;🤖+Automating+Quality+at+Scale;🌍+Open+to+Remote+%26+International+Opportunities;✅+If+it+ships%2C+I+tested+it." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2C5364&center=true&vCenter=true&width=600&lines=Breaking+things+so+users+don't+have+to;Automating+Quality+at+Scale;Open+to+Remote+%26+International;If+it+ships%2C+I+tested+it." alt="Typing SVG" />
 </div>
 
 <br/>
